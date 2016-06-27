@@ -6,4 +6,12 @@ The equation involves three portions.  The proportional portion, the integral po
 
 One issue we encountered early on is what is known as Integral Windup.  This occurs when the newly set angle is far away from the current angle of the motor.  Understandably, this will quickly create a massive integral error which will be difficult to eliminate and almost guarantees an overshoot.  To combat this, a cap was placed on the amount to which the integral error is able to accumulate, that way, even a small overshoot can practically eliminate all of the error accrued by the summation of errors.
 
-The values of the Kp, Ki, and Kd constants are typically calculated through one of several ways which will be detailed in a later section.
+The values of the Kp, Ki, and Kd constants are typically calculated through one of several ways which will be detailed in this next section.
+
+### PID Tuning Methods
+
+The Ziegler–Nichols tuning method is a heuristic method of tuning a PID controller. It was developed by John G. Ziegler and Nathaniel B. Nichols. It is performed by setting the I (integral) and D (derivative) gains to zero. The "P" (proportional) gain, is then increased (from zero) until it reaches the ultimate gain , at which the output of the control loop has stable and consistent oscillations. and the oscillation period are used to set the P, I, and D gains depending on the type of controller used:
+
+The Tyreus Luyben tuning method works exactly the same as the Ziegler Nicholes method, however it, uses different values for setting the tuning parameters.  It is said to offer better stability overall.
+
+In our project, we utilized both but found that the Tyreus Luyben method landed us closer to our goal.  Heuristically tuning the PID loop is preferred in many cases as the calculations which consider all factors can become extreme in certain circumstances.
