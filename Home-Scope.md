@@ -16,3 +16,4 @@ What you have here is the heart of a very basic Servo Loop.  The term Servo Loop
 
 Our goal was to have a system up and running within three months, scratching away at the issue between work and school.  Though the result isn't as polished as we'd like, we were nevertheless successful.  Here is a somewhat thorough presentation of the project, what it consists of, and how it was handled.
 
+
