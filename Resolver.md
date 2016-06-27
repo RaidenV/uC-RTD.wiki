@@ -1,8 +1,8 @@
 ### Rotary Resolver
 
-                                      ![](http://i.imgur.com/t6ZpokZ.png)
+![](http://i.imgur.com/t6ZpokZ.png)![](http://i.imgur.com/f1YCs8Z.png)
 
-                                      ![](http://i.imgur.com/f1YCs8Z.png)
+
 
 The rotary resolver is a system of three uniquely arranged transformer windings that allow you to determine the absolute angle of a shaft based on the amplitude and phase output of two of the windings.  The resolver is arranged such that the two coils for sine and cosine are place 90 degrees from one another.  There is then a third coil which rotates with the shaft.  This is the coil upon which the excitation signal is placed.  By knowing the phase of the excitation signal, one can then determine the angle through the measurement of the two output waves which produce a unique amplitude and phase for each degree.
 
